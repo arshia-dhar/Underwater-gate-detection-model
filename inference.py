@@ -1,7 +1,7 @@
 """Gate detection with colour correction and padding.
 
-    python detect_gate.py                     # test.mp4, shows a window
-    python detect_gate.py clip.mp4 out.mp4    # writes a video instead
+    python inferencee.py                     # test.mp4, shows a window
+    python inference.py clip.mp4 out.mp4    # writes a video instead
 """
 import sys
 
